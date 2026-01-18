@@ -1,0 +1,47 @@
+:root {
+    /* Base Colors */
+    --bg-dark: #0a0a0a;
+    --bg-card: #111111;
+    --bg-card-hover: #1a1a1a;
+
+    /* Accents */
+    --primary: #00f2ff;
+    /* Neon Cyan */
+    --primary-dim: rgba(0, 242, 255, 0.1);
+    --secondary: #7000ff;
+    /* Neon Purple */
+    --accent-gradient: linear-gradient(135deg, var(--primary), var(--secondary));
+
+    /* Text */
+    --text-main: #ffffff;
+    --text-muted: #a0a0a0;
+
+    /* Spacing */
+    --container-width: 1200px;
+    --header-height: 70px;
+
+    /* Transitions */
+    --transition-fast: 0.2s ease;
+    --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+html.dark {
+    color-scheme: dark;
+}
+
+html.light {
+    color-scheme: light;
+    /* Base Colors */
+    --bg-dark: #f0f2f5;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f8f9fa;
+
+    /* Text */
+    --text-main: #1a1a1a;
+    --text-muted: #666666;
+
+    /* Accents - Keep same or adjust for visibility */
+    --primary: #00a8b3;
+    /* Darker cyan for better contrast on white */
+    --primary-dim: rgba(0, 168, 179, 0.1);
+}
