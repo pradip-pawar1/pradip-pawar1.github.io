@@ -20,34 +20,25 @@ export const data = {
     ],
     projects: [
         {
+            title: "Rainfall Prediction App",
+            image: "assets/C1 rainfall prediction.png",
+            link: "https://github.com/pradip-pawar1/End-to-End-Rainfall-Prediction.git",
+            desc: "End-to-end ML project predicting next-day rainfall using the weatherAUS dataset, covering data cleaning, EDA, feature engineering, model training, evaluation, and basic deployment.",
+            tech: ["Python", "Pandas", "Scikit-learn", "FastAPI", "Streamlit", "Deployment"]
+        },
+        {
             title: "California Housing Pricing Model",
-            type: "ML Project",
+            image: "assets/C2 house pricing.png",
+            link: "https://github.com/pradip-pawar1/california_house_pricing.git",
             desc: "Regression model using Scikit-learn. Includes dataset exploration, feature processing, evaluation metrics, and insights.",
-            tech: ["Python", "Scikit-learn", "Pandas"]
+            tech: ["Python", "Scikit-learn", "Pandas", "Seaborn", "Matplotlib"]
         },
         {
-            title: "YouTube Audio/Video Downloader",
-            type: "Python App",
-            desc: "Functional Python tool with error handling, smooth workflow, and well-structured code.",
-            tech: ["Python", "Tkinter", "Pytube"]
-        },
-        {
-            title: "Student Habit Analysis",
-            type: "Data Analytics",
-            desc: "Performed EDA and visualizations to derive insights on patterns and behavior.",
-            tech: ["Python", "Matplotlib", "Seaborn"]
-        },
-        {
-            title: "Aero-Version – Data Science Simulation",
-            type: "Job Simulation",
+            title: "AeroVision Project",
+            image: "assets/C3 AeroVision.png",
+            link: "https://github.com/pradip-pawar1/AeroVision-data_science_project.git",
             desc: "Completed job simulation tasks for British Airways. Includes real datasets, analysis, business insights, and ML approach.",
-            tech: ["Data Analysis", "ML", "Business Insights"]
-        },
-        {
-            title: "Raw python logic building",
-            type: "Python App",
-            desc: "Github repository with raw python code. Created for practice and learning python logic building.",
-            tech: ["Python"]
+            tech: ["Data Analysis", "Scikit-learn", "Business Insights", "Visualization", "Python"]
         }
     ],
     experience: [

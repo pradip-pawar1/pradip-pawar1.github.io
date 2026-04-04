@@ -162,10 +162,16 @@ const renderProjects = () => {
     const projects = document.getElementById('projects');
     const projectsHTML = data.projects.map(project => `
         <div class="card">
-            <h3 class="card-title">${project.title}</h3>
-            <p class="card-desc">${project.desc}</p>
-            <div class="tech-stack">
-                ${project.tech.map(t => `<span class="tech-tag">${t}</span>`).join('')}
+            <img src="${project.image}" class="card-img" alt="${project.title}">
+            <div class="card-content">
+                <h3 class="card-title">${project.title}</h3>
+                <p class="card-description">${project.desc}</p>
+                <div class="card-capsules">
+                    ${project.tech.map(t => `<span>${t}</span>`).join('')}
+                </div>
+                <a href="${project.link}" target="_blank">
+                    <button class="card-button">View Project</button>
+                </a>
             </div>
         </div>
     `).join('');
@@ -173,7 +179,7 @@ const renderProjects = () => {
     projects.innerHTML = `
         <div class="container">
             <h2 class="section-title">Projects</h2>
-            <div class="grid-container">
+            <div class="grid-container" id="projects-grid">
                 ${projectsHTML}
             </div>
         </div>
