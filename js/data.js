@@ -61,7 +61,7 @@ export const data = {
             institution: "CodeWithHarry",
             date: "Oct 2025",
             desc: "Completed comprehensive data science training.",
-            certificate: "The_Ultimate_Job_Ready_Data_Science_Course_Certificate.pdf"
+            certificate: "Course_Certificate.pdf"
         },
         {
             degree: "2nd year Civil Engineering Student",
